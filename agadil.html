@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Agadil Kultayev</title>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- MEMBER SELECTOR -->
+        <div class="member-switch">
+          <button class="member-btn" id="memberSelectorBtn">
+            <img src="images/avatars/Agadil.jpg" alt="Team avatar" />
+            <span>Team</span>
+            <span class="chev">▼</span>
+          </button>
+
+          <!-- DROPDOWN LIST -->
+          <div class="member-list" id="memberList" aria-hidden="true">
+            <button class="member-item" onclick="location.href='madiyar.html'">
+              Bimuratov Madiyar
+            </button>
+            <button class="member-item" onclick="location.href='aisha.html'">
+              Kenzhebayeva Aisha
+            </button>
+            <button class="member-item" onclick="location.href='agadil.html'">
+              Kultayev Agadil
+            </button>
+            <button class="member-item" onclick="location.href='azamat.html'">
+              Zharas Azamat
+            </button>
+            <button class="member-item" onclick="location.href='index.html'">
+              About Team
+            </button>
+          </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- HERO / ABOUT -->
+      <section id="about" class="hero reveal">
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <div class="avatar-wrap" role="img" aria-label="profile avatar">
+              <span class="avatar-label"
+                >Hello! I am <strong>Kultayev Agadil</strong></span
+              >
+              <img
+                src="images/avatars/Agadil.jpg"
+                alt="Profile avatar"
+                class="avatar"
+              />
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <p class="subtitle">A Student who</p>
+
+            <h1 class="hero-title">
+              Builds his future<br />
+              with <span class="cover">technology</span>...
+            </h1>
+
+            <p class="hero-tagline">
+              Learning and creating is the best way to grow.
+            </p>
+
+            <h2 class="name-line">
+              I'm an Information Systems Student.<span class="cursor">|</span>
+            </h2>
+            <p class="current">
+              Currently studying at SDU University (3rd course), specializing in
+              <span class="company">Cisco & Game Development</span>.
+            </p>
+
+            <p class="bio">
+              My name is <strong>Kultayev Agadil</strong>, and I’m a 3rd-year
+              student at SDU University majoring in
+              <strong>Information Systems</strong>. I focus on
+              <strong>Cisco, Game Development, and Web Development</strong
+              >.<br /><br />
+
+              This semester I am taking <strong>Cisco Networking</strong>,
+              <strong>Web Development</strong>, and
+              <strong>EdTech Platforms for Learning</strong>. I also work on
+              projects that include developing educational websites and
+              platforms for student learning.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="container skills reveal">
+        <div class="icons-row">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+            class="skill-icon"
+          />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+            class="skill-icon"
+          />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+            class="skill-icon"
+          />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+            class="skill-icon"
+          />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+            class="skill-icon"
+          />
+        </div>
+
+        <div class="level-wrapper">
+          <span class="level-text">Junior</span>
+          <div class="level-bar">
+            <div class="level-fill"></div>
+          </div>
+          <span class="level-text">Middle</span>
+        </div>
+
+        <div class="skills-box">
+          <div class="skill-item">
+            <span>Python</span>
+            <div class="skill-bar"><div class="fill f80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>Cisco</span>
+            <div class="skill-bar"><div class="fill f80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>Java</span>
+            <div class="skill-bar"><div class="fill f70"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>JavaScript</span>
+            <div class="skill-bar"><div class="fill f60"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>HTML</span>
+            <div class="skill-bar"><div class="fill f55"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>CSS</span>
+            <div class="skill-bar"><div class="fill f55"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="container projects reveal">
+        <article class="project" data-persons="Agadil">
+          <div class="meta">
+            <div class="featured-label">Featured Project</div>
+            <h1>EdTech Platform</h1>
+            <div class="card">
+              <div class="small">Featured Website</div>
+              <div class="title">Learning Platform</div>
+              <p>
+                A web-based platform to enhance student learning, track
+                progress, and offer interactive lessons in IT, Cisco, and
+                programming.
+              </p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="images/project-screens/edutech.jpg" />
+          </div>
+        </article>
+
+        <article class="project reverse" data-persons="Agadil">
+          <div class="thumb">
+            <img src="images/project-screens/puzzle.jpg" />
+          </div>
+          <div class="meta">
+            <div class="header">
+              <div class="featured-label">Featured Project</div>
+              <h1>Game Development Project</h1>
+            </div>
+            <div class="card">
+              <div class="small">Featured Game</div>
+              <div class="title">Arcade Game</div>
+              <p>
+                A small arcade-style game built as part of my course in game
+                development, demonstrating logic, graphics, and interactivity.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="container contact-section-wrapper reveal">
+        <div class="contact-content">
+          <h1 class="contact-title">Contact</h1>
+
+          <p class="contact-message">
+            I'm currently looking for opportunities in Cisco networking, web
+            development, and educational platforms. Feel free to reach out —
+            let's collaborate!
+          </p>
+
+          <a class="contact-email" href="mailto:230103368@sdu.edu.kz">
+            230103368@sdu.edu.kz
+          </a>
+
+          <div class="contact-socials">
+            <a
+              href="https://www.instagram.com/"
+              aria-label="Instagram"
+              target="_blank"
+              class="social-circle social-instagram"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                role="img"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm6.5-.25a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"
+                />
+              </svg>
+            </a>
+
+            <a
+              href="https://wa.me/"
+              aria-label="WhatsApp"
+              target="_blank"
+              class="social-circle social-whatsapp"
+            >
+              <svg
+                viewBox="0 0 30 30"
+                role="img"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M16.001 3C9.397 3 4 8.397 4 15.027c0 2.526.744 4.983 2.086 7.1L4 29l7.108-2.04A12.94 12.94 0 0016.027 27C22.657 27 28 21.603 28 14.973 28 8.343 22.657 3 16.027 3zm0 22.667c-1.824 0-3.616-.48-5.2-1.392l-.368-.208-4.016 1.056 1.072-3.968-.24-.384A10.63 10.63 0 015.333 15c0-5.92 4.773-10.693 10.694-10.693 2.88 0 5.584 1.12 7.616 3.152 2.032 2.048 3.152 4.768 3.152 7.6 0 5.92-4.832 10.736-10.752 10.736zM21.333 18.527c-.336-.176-1.984-.976-2.288-1.088-.304-.112-.528-.176-.752.176-.224.336-.864 1.088-1.056 1.312-.192.224-.384.256-.72.08-.336-.176-1.424-.528-2.712-1.68-1-.896-1.68-2.016-1.872-2.352-.192-.336-.016-.512.144-.688.152-.152.336-.4.512-.608.176-.208.24-.352.368-.592.128-.24.064-.448-.032-.624-.096-.176-.752-1.808-1.024-2.48-.272-.672-.544-.576-.752-.576-.192 0-.416-.032-.64-.032s-.592.08-.896.448c-.304.368-1.184 1.152-1.184 2.8s1.216 3.232 1.376 3.456c.16.224 2.384 3.648 5.776 5.12 3.392 1.472 3.392.992 4 .928.608-.064 1.984-.8 2.272-1.568.288-.768.288-1.424.208-1.568-.08-.144-.304-.224-.64-.4z"
+                />
+              </svg>
+            </a>
+
+            <a
+              href="https://t.me/"
+              aria-label="Telegram"
+              target="_blank"
+              class="social-circle social-telegram"
+            >
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M21.5 2.5L2.7 10.4c-1.3.5-1.3 1.3-.2 1.7l4.7 1.5 1.8 5.6c.3.8.7 1 1.3.6l2.6-2 4.1 3.1c.8.4 1.4.2 1.6-.8l3-16.2c.3-1.3-.5-1.9-1.5-1.4zM17 7.1l-7 6.4-.3 3.1-1.2-3.9L17 7.1z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">© 2025 — Team UniTalent</div>
+        <nav class="footer-links">
+          <a href="madiyar.html">Madiyar</a>
+          <a href="aisha.html">Aisha</a>
+          <a href="agadil.html">Agadil</a>
+          <a href="azamat.html">Azamat</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+  </body>
+</html>

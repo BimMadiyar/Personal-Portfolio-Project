@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Team — Personal Portfolios</title>
+
+    <!-- Fonts (same as other pages) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Global stylesheet (shared by all member pages) -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Small page-specific styles for the team grid (kept minimal) -->
+    <style>
+      /* Team hero override — centered, short intro */
+      .team-hero {
+        padding: 110px 0 40px;
+        text-align: center;
+      }
+      .team-hero .eyebrow {
+        color: var(--muted);
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        margin-bottom: 8px;
+      }
+      .team-hero h1 {
+        margin: 0 auto 10px;
+        font-size: clamp(28px, 4vw, 44px);
+        line-height: 1.05;
+        max-width: 900px;
+        color: var(--text);
+        font-weight: 700;
+      }
+      .team-hero p.lead {
+        color: rgba(255, 255, 255, 0.78);
+        max-width: 70ch;
+        margin: 12px auto 0;
+        font-size: 1rem;
+      }
+
+      /* Team grid */
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 28px;
+        margin: 46px 0 70px;
+        align-items: stretch;
+      }
+
+      /* Member card */
+      .member-card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          rgba(255, 255, 255, 0.01)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.03);
+        padding: 20px;
+        border-radius: 14px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+        min-height: 260px;
+      }
+      .member-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      }
+
+      .member-thumb {
+        width: 96px;
+        height: 96px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+        margin-bottom: 14px;
+        background: radial-gradient(
+          circle at 30% 30%,
+          rgba(123, 60, 255, 0.06),
+          transparent
+        );
+        padding: 4px;
+      }
+      .member-name {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin: 6px 0 4px;
+        color: var(--text);
+      }
+      .member-role {
+        color: var(--muted);
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+      .member-cta {
+        margin-top: auto;
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: linear-gradient(
+          90deg,
+          rgba(123, 60, 255, 0.12),
+          rgba(123, 60, 255, 0.04)
+        );
+        border: 1px solid rgba(123, 60, 255, 0.14);
+        color: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.12s;
+      }
+      .member-cta:hover {
+        transform: translateY(-3px);
+      }
+
+      /* ===== ABOUT TEAM SECTION ===== */
+      .about-team {
+        padding-top: 5px;
+        padding-bottom: 20px;
+        text-align: center;
+        background: inherit; /* blend with page */
+      }
+
+      .about-team-title {
+        font-size: 40px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 20px;
+        line-height: 1.1;
+      }
+
+      .about-team-text {
+        max-width: 70ch;
+        margin: 0 auto;
+        font-size: 1.15rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.82);
+        font-weight: 400;
+      }
+
+      /* responsive grid */
+      @media (max-width: 1000px) {
+        .team-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+      }
+      @media (max-width: 600px) {
+        .team-grid {
+          grid-template-columns: 1fr;
+        }
+        .team-hero {
+          padding: 40px 0 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- MEMBER SELECTOR -->
+        <div class="member-switch">
+          <button class="member-btn" id="memberSelectorBtn">
+            <img
+              src="data:image/svg+xml;utf8,
+        <svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>
+        <rect width='100%' height='100%' fill='%237b3cff'/>
+        <text x='50%' y='50%' font-family='Quicksand' font-size='90'
+        fill='white' text-anchor='middle' dominant-baseline='middle'>
+        T</text></svg>"
+              alt="Team avatar"
+            />
+
+            <span>Web-Front Team</span>
+            <span class="chev">▼</span>
+          </button>
+
+          <!-- DROPDOWN LIST -->
+          <div class="member-list" id="memberList" aria-hidden="true">
+            <button class="member-item" onclick="location.href='madiyar.html'">
+              Bimuratov Madiyar
+            </button>
+            <button class="member-item" onclick="location.href='aisha.html'">
+              Kenzhebayeva Aisha
+            </button>
+            <button class="member-item" onclick="location.href='agadil.html'">
+              Kultayev Agadil
+            </button>
+            <button class="member-item" onclick="location.href='azamat.html'">
+              Zharas Azamat
+            </button>
+            <button class="member-item" onclick="location.href='index.html'">
+              Web-Front Team
+            </button>
+          </div>
+        </div>
+
+        <!-- NAVBAR LINKS -->
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="#members" class="nav-link">Members</a>
+          <a href="#about-team" class="nav-link">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Team Hero -->
+      <section class="team-hero reveal">
+        <div class="container">
+          <div class="eyebrow">Team Portfolio</div>
+          <h1>Welcome — pick a team member to view their personal portfolio</h1>
+          <p class="lead">
+            We are a four-person student team. Each member has a dedicated
+            portfolio page with About, Skills, Projects and Contact details.
+            Click a card below to open the personal page.
+          </p>
+        </div>
+      </section>
+
+      <!-- Members Grid -->
+      <section id="members" class="container reveal">
+        <div class="team-grid" role="list" aria-label="Team members">
+          <!-- Madiyar -->
+          <article
+            class="member-card"
+            role="listitem"
+            aria-labelledby="madiyar-name"
+          >
+            <img
+              class="member-thumb"
+              src="images/avatars/Madiyar.jpg"
+              alt="Madiyar avatar"
+            />
+            <h3 id="madiyar-name" class="member-name">Bimuratov Madiyar</h3>
+            <div class="member-role">Backend Developer</div>
+            <a
+              class="member-cta"
+              href="madiyar.html"
+              aria-label="Open Madiyar's portfolio"
+              >View profile →</a
+            >
+          </article>
+
+          <!-- Aisha -->
+          <article
+            class="member-card"
+            role="listitem"
+            aria-labelledby="aisha-name"
+          >
+            <!-- placeholder svg avatar — replace with images/aisha.png if available -->
+            <img
+              class="member-thumb"
+              src="images/avatars/Aisha.jpg"
+              alt="Aisha avatar"
+            />
+            <h3 id="aisha-name" class="member-name">Kenzhebayeva Aisha</h3>
+            <div class="member-role">Frontend Developer</div>
+            <a
+              class="member-cta"
+              href="aisha.html"
+              aria-label="Open Aisha's portfolio"
+              >View profile →</a
+            >
+          </article>
+
+          <!-- Agadil -->
+          <article
+            class="member-card"
+            role="listitem"
+            aria-labelledby="agadil-name"
+          >
+            <img
+              class="member-thumb"
+              src="images/avatars/Agadil.jpg"
+              alt="Agadil avatar"
+            />
+            <h3 id="agadil-name" class="member-name">Kultayev Agadil</h3>
+            <div class="member-role">Game Developer</div>
+            <a
+              class="member-cta"
+              href="agadil.html"
+              aria-label="Open Agadil's portfolio"
+              >View profile →</a
+            >
+          </article>
+
+          <!-- Azamat -->
+          <article
+            class="member-card"
+            role="listitem"
+            aria-labelledby="azamat-name"
+          >
+            <img
+              class="member-thumb"
+              src="images/avatars/Zharas.jpg"
+              alt="Zharas avatar"
+            />
+            <h3 id="azamat-name" class="member-name">Zharas Azamat</h3>
+            <div class="member-role">Data / DevOps</div>
+            <a
+              class="member-cta"
+              href="azamat.html"
+              aria-label="Open Azamat's portfolio"
+              >View profile →</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <!-- About Team Section -->
+      <section id="about-team" class="about-team reveal">
+        <div class="container">
+          <h2 class="about-team-title">About Our Team</h2>
+
+          <p class="about-team-text">
+            We are a four-person student team from SDU University, working
+            together on academic and creative projects. Right now we are
+            participating in the Web Front course to complete our midterm
+            project as a team.
+            <br /><br />
+            Each of us contributes unique strengths to the Personal Portfolio
+            website — focusing on the <strong>About Me</strong>,
+            <strong>Skills</strong>, <strong>Projects</strong>, and
+            <strong>Contact</strong> sections. <br /><br />
+            Our shared mission is to build clean, functional, and modern digital
+            experiences — and of course, to get <strong>100%</strong> on the
+            Midterm :)
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">© 2025 — Team UniTalent</div>
+
+        <nav class="footer-links">
+          <a href="madiyar.html">Madiyar</a>
+          <a href="aisha.html">Aisha</a>
+          <a href="agadil.html">Agadil</a>
+          <a href="azamat.html">Azamat</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("memberSelectorBtn");
+      const list = document.getElementById("memberList");
+
+      btn.addEventListener("click", () => {
+        const isOpen = list.getAttribute("aria-hidden") === "false";
+        list.setAttribute("aria-hidden", isOpen ? "true" : "false");
+        list.classList.toggle("show");
+      });
+
+      // close if clicking outside
+      document.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !list.contains(e.target)) {
+          list.setAttribute("aria-hidden", "true");
+          list.classList.remove("show");
+        }
+      });
+
+      // scroll reveal animation
+      const revealElements = document.querySelectorAll(".reveal");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active");
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      revealElements.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
